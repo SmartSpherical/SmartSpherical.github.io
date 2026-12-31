@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://smartspherical.github.io/</loc><lastmod>2026-12-31</lastmod></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://smartspherical.github.io/pages.xml</loc></sitemap>
+  <sitemap><loc>https://smartspherical.github.io/hollow-pines-game/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://smartspherical.github.io/bankshot-brigade/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://smartspherical.github.io/wordbank/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://smartspherical.github.io/camera-hub-releases/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://smartspherical.github.io/markham-smart-lock/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://smartspherical.github.io/real-estate-sign-installation/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://smartspherical.github.io/home_renovation_business_site/sitemap.xml</loc></sitemap>
+</sitemapindex>
